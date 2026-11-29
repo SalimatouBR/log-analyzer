@@ -35,3 +35,20 @@ jobs:
 
       - name: Tester l'image
         run: docker run --rm log-analyzer data/sample.log --threshold 2
+
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Installer Ruff
+        run: pip install ruff
+
+      - name: Vérifier le code
+        run: ruff check .
