@@ -49,3 +49,17 @@ L'option `--threshold` fixe le nombre d'échecs de connexion avant alerte
 - Dashboard Streamlit
 - Pipeline d'intégration continue et conteneurisation Docker
 - Détection d'anomalies par machine learning
+
+## Architecture
+
+```mermaid
+flowchart LR
+    A[Fichier de logs] --> B[Parser]
+    B --> C[DataFrame pandas]
+    C --> D[Détecteur]
+    D --> E[Rapport d'alertes]
+```
+
+## Aperçu
+
+![Aperçu](docs/apercu.png)
