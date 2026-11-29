@@ -1,5 +1,7 @@
 # Log Analyzer
 
+![CI](https://github.com/SalimatouBR/log-analyzer/actions/workflows/ci.yml/badge.svg)
+
 Outil en Python qui analyse des logs de serveur web (format nginx/Apache) :
 statistiques de trafic et détection d'activités suspectes.
 
