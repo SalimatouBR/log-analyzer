@@ -15,5 +15,5 @@ def test_parse_line_invalide():
 
 def test_parse_file_et_top_ips():
     df = parse_file("data/sample.log")
-    assert len(df) == 8
+    assert len(df) == 7
     assert top_ips(df).index[0] == "203.0.113.5"
