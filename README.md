@@ -15,7 +15,7 @@ statistiques de trafic et détection d'activités suspectes.
 
 Python 3.10 ou plus est nécessaire.
 
-    git clone https://github.com/TON-PSEUDO/log-analyzer.git
+    git clone https://github.com/SalimatouBR/log-analyzer.git
     cd log-analyzer
     python3 -m venv .venv
     source .venv/bin/activate
